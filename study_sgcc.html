@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>스터디 | Portfolio</title>
+  <link rel="stylesheet" href="https://unpkg.com/@picocss/pico@2.0.6/css/pico.min.css">
+
+  <!-- 코드 하이라이팅 (Prism.js CDN) -->
+  <link rel="stylesheet" href="https://unpkg.com/prismjs@1/themes/prism.min.css">
+  <script src="https://unpkg.com/prismjs@1/components/prism-core.min.js"></script>
+  <script src="https://unpkg.com/prismjs@1/components/prism-clike.min.js"></script>
+  <script src="https://unpkg.com/prismjs@1/components/prism-python.min.js"></script>
+
+  <style>
+    .codecard {
+      border: 1px solid var(--muted-border-color);
+      border-radius: 1rem;
+      padding: 1rem;
+      background: var(--surface-2, #f9f9fb); /* 밝은 박스 배경 */
+      margin: 14px 0;
+    }
+  
+    .codebar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: .75rem;
+    }
+  
+    .btn {
+      padding: .45rem .8rem;
+      border: 1px solid var(--muted-border-color);
+      border-radius: .65rem;
+      background: #fff;
+      cursor: pointer;
+      font-size: .85rem;
+    }
+  
+    .sem-title {
+      display: flex;
+      flex-direction: column;
+      line-height: 1.2;
+    }
+  
+    .sem-top {
+      font-weight: 700;
+      font-size: 1.05rem;
+    }
+  
+    .sem-bottom {
+      font-weight: 600;
+      font-size: .95rem;
+      color: var(--muted-color);
+    }
+  
+    /* ✅ ai.html 스타일 기반: 밝은 코드 블록 */
+    pre,
+    code,
+    .codecard pre,
+    .codecard pre code {
+      font-size: 11px !important;
+      line-height: 1.3;
+      background: #fafafa;         /* 밝은 회색 배경 */
+      color: #111;                 /* 진한 글씨 */
+      border: 1px solid #e5e7eb;   /* 얇은 테두리 */
+      border-radius: 10px;
+      padding: 12px;
+      overflow-x: auto;
+      white-space: pre-wrap;
+      word-break: break-word;
+      overflow-wrap: anywhere;
+      box-sizing: border-box;
+    }
+  
+    .code-actions {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+  </style>
+  
+</head>
+
+<body>
+  <nav class="container">
+    <ul><li><a href="index.html#projects">← Back</a></li></ul>
+    <ul><li><strong>스터디</strong></li></ul>
+  </nav>
+
+  <main class="container">
+    <h1 style="margin-top:1rem">Sgcc</h1>
+    <p class="muted">이 페이지는 스터디 세부 내용을 담는 서브 페이지입니다.</p>
+
+      <!-- Week1 -->
+      <article class="codecard">
+        <div class="codebar">
+          <div class="left">
+            <div class="sem-title">
+              <div class="sem-top">Week1</div>
+              <div class="sem-bottom">탐색적 분석(EDA)</div>
+            </div>
+          </div>
+          <div class="code-actions">
+            <a class="btn" href="study/week1.py" download>다운로드</a>
+            <button class="btn" data-copy="#code-week1">복사</button>
+            <button class="btn" data-load="study/week1.py" data-target="#code-week1">불러오기</button>
+          </div>
+        </div>
+        <div class="codewrap">
+          <pre><code id="code-week1" class="language-python">
+
+            print("Hello world")
+            print(20251099)
+            print("고유정")
+            print(3.141592)
+            print(True)
+            print(4>5)
+            print(type(1))
+            print(type("2"))
+            print(type(3.14))
+            print(type(5>2))
+            print(type(int("1")))
+            print("21"+"3")
+            print(int("21")+int("3"))
+            print(int("1234"))
+            print(2+8)
+            print('2'+'8')
+            print(2*8)
+            print("2"*8)
+            print(5%2)
+            print(2==2)
+            print(2!=4)
+            print(3<1)
+            print("aa"=="aa")
+            print(("21"+"3")=="213")
+            x=5
+            print(x)
+            x=x+2
+            print(x)
+            print(type(1))
+            a=1.0
+            print(type(a))
+            a="1.0"
+            print(type(a))
+            a=input()
+            print(type(a))
+            name = input("이름을 입력해주세요 : ")
+            print(name, "님 반갑습니다!")
+            
+          </code></pre>
+        </div>
+      </article>
+
+      <!-- Week2 -->
+      <article class="codecard">
+        <div class="codebar">
+          <div class="left">
+            <div class="sem-title">
+              <div class="sem-top">Week2</div>
+              <div class="sem-bottom">결측치/이상치/스케일링</div>
+            </div>
+          </div>
+          <div class="code-actions">
+            <a class="btn" href="study/week2.py" download>다운로드</a>
+            <button class="btn" data-copy="#code-week2">복사</button>
+            <button class="btn" data-load="study/week2.py" data-target="#code-week2">불러오기</button>
+          </div>
+        </div>
+        <div class="codewrap">
+          <pre><code id="code-week2" class="language-python">
+
+            x = list()
+            num_element = input('list의 원소의 개수 : ')
+            num_element = int(num_element)
+            
+            for i in range(num_element):
+                element = int(input('원소를 입력해주세요 : '))
+                x.append(element)
+            
+            num_query = int(input('요청의 개수 : '))
+            for i in range(num_query):
+                index = int(input('몇 번째 원소가 필요하신가요? : '))
+                print(index, '번째 원소는 ', x[index],'입니다.')
+          </code></pre>
+        </div>
+      </article>
+
+      <!-- Week3 -->
+      <article class="codecard">
+        <div class="codebar">
+          <div class="left">
+            <div class="sem-title">
+              <div class="sem-top">Week3</div>
+              <div class="sem-bottom">모델 비교 & 제출 파이프라인</div>
+            </div>
+          </div>
+          <div class="code-actions">
+            <a class="btn" href="study/week4.py" download>다운로드</a>
+            <button class="btn" data-copy="#code-week4">복사</button>
+            <button class="btn" data-load="study/week4.py" data-target="#code-week4">불러오기</button>
+          </div>
+        </div>
+        <div class="codewrap">
+          <pre><code id="code-week4" class="language-python">
+            ##1 광년구하기 
+            dist = input("거리? ")
+            dist2 = float(dist) 
+            light_speed = 300000.0
+            light_year = light_speed * 24 * 365 * 60 * 60
+            dist3 = dist2 / light_year
+            print("거리는 {}이고 {:.2f}광년".format(dist, dist3))
+            #40e12->float,int 불가능 ...dist = input()산술연산이 안돼서 처리하려고 dist2만들어서 실수 연산 가능하게 함
+            
+            
+            ##2 전화번호 형식 변환 (1).join (2) 리스트 슬라이싱
+            a = input()
+            b = "{}".format(a[:3], a[3:7], a[7:1])
+            
+            string = input().split()
+            string = ''.join(string)
+            
+            seg1 = string[0:3]
+            seg2 = string[3:7]
+            seg3 = string[7:]
+            phone = seg1 + "-" + seg2 + "-" + seg3
+            print(phone)
+            
+            
+            ##3 리스트 출력
+            country_list = ['미국', '브라질', '한국']
+            medal_list = [
+                [4,0,1]
+                [1,2,4]
+                [3,1,5]
+            ]
+            
+            name = input('나라? ')
+            if name in country_list:
+                i = country_list.index(name)
+                print(medal_list[i])
+            else:
+                print("잘못 입력!")
+            #in, .index, 행렬꼴
+            
+            
+            ##4 메달 수 수정- 추가 금메달 한국 2
+            medal_dict = {}
+            medal_dict['미국'] = 4
+            medal_dict['브라질'] = 1
+            medal_dict['한국'] = 3
+            
+            print(medal_dict)
+            query = input('수정값(나라-추가 금메달)').split('-')
+            medal_dict[query[0]] += int(query[1])
+            print(medal_dict)
+            #dict, key value
+            
+            #----------------------
+            
+            
+            ##1 암호 입력 받고 유효한 암호인지 판별하기
+            #암호 6글자 이상, 숫자로 시작할 수 없음, 공백문자 없음 -> 유효하면 '사용가능' 아니면 '사용불가' 출력
+            숫자 = '0123456789'
+            
+            x = input("유효한 암호?₩n")
+            if len(x)<6: print("사용불가")
+            elif ' ' in x : print('사용불가')
+            elif x[0] in 숫자: print('사용불가')
+            else: print("사용가능")
+            print()
+            
+            
+            ##3 학생 정보 임의 할당. 학번입력받고 이름 추출해서 출력. 빈 문자열 입력시 '종료!'출력하고 반복을 종료. 없는 학번이면 '없음!'출력
+            학생 = {'202201': ('최양업', '010-1234-4500'),
+                  '202262': ('정약용','010-2230-6540'),
+                  '202216': ('김대건','010-3232-7788')}
+            print("*학생 이름 찾기입니다")
+            
+            while True:
+            학번 = input('학번? ')
+            if 학번=='':
+                print('종료!')
+                break
+            
+            if 학번 not in 학생:
+                print('없음!')
+                continue
+            
+            값= 학생[학번]
+            name =값[0]
+            print(name)
+            
+            
+            #----------------------
+            
+            
+            #백준2439번 별 찍기 문제: 첫째줄에는 별1개 둘째줄에는 별 2개...n번째 줄에는 별n개 (오른쪽 정렬)
+            n = int(input())
+            for i in range(5):
+                print(" " * (4-i) + "*" * (i+1))
+            #공백 4,3,2,1,0 -> 4-i
+            
+            
+          
+            #----------------------
+            
+            
+            ##함수
+            def add(a,b):
+                return a + b
+            print(add(2,3))
+            
+            #피보나치 수열 정의 -> 수학적 귀납법
+            def fib(n : int)->int:
+                if n < 2:
+                    return n
+                return fib(n - 1) + fib(n - 2)
+            #함수 계속 호출하는 재귀함수
+          </code></pre>
+        </div>
+      </article>
+    </section>
+
+  </main>
+
+  <footer class="container">
+    <small class="muted">© Subpage · 스터디</small>
+  </footer>
+
+  <script>
+    // 코드 불러오기
+    document.querySelectorAll('button[data-load]').forEach(btn=>{
+      btn.addEventListener('click', async ()=>{
+        const raw = btn.getAttribute('data-load');
+        const url = new URL(raw, window.location.href).toString();
+        const target = document.querySelector(btn.getAttribute('data-target'));
+        const original = btn.textContent;
+        btn.disabled = true; btn.textContent = '불러오는 중...';
+        try{
+          const res = await fetch(url, { cache:'no-cache' });
+          if(!res.ok) throw new Error(res.status + ' ' + res.statusText + ' : ' + url);
+          const txt = await res.text();
+          target.textContent = txt;
+          if (window.Prism) Prism.highlightElement(target);
+          btn.textContent = '다시 불러오기';
+        }catch(e){
+          target.textContent = '# 코드를 불러오지 못했습니다. (' + e.message + ')';
+          btn.textContent = '다시 시도';
+          console.error(e);
+        }finally{
+          btn.disabled = false;
+        }
+      });
+    });
+
+    // 복사
+    document.querySelectorAll('button[data-copy]').forEach(btn=>{
+      btn.addEventListener('click', async ()=>{
+        const target = document.querySelector(btn.getAttribute('data-copy'));
+        const text = target ? target.textContent : '';
+        try{
+          await navigator.clipboard.writeText(text);
+          const t = btn.textContent;
+          btn.textContent = '복사됨!';
+          setTimeout(()=>btn.textContent=t, 1200);
+        }catch(e){
+          alert('복사 실패: 권한을 확인하세요.');
+        }
+      });
+    });
+
+    // 다운로드
+    document.querySelectorAll('a[download],button[data-download]').forEach(el=>{
+      if(el.tagName === 'BUTTON'){
+        el.addEventListener('click', ()=>{
+          const sel = el.getAttribute('data-download');
+          const name = el.getAttribute('data-filename') || 'code.txt';
+          const text = document.querySelector(sel)?.textContent || '';
+          const blob = new Blob([text], {type:'text/plain'});
+          const url = URL.createObjectURL(blob);
+          const a = document.createElement('a');
+          a.href = url; a.download = name; document.body.appendChild(a); a.click();
+          a.remove(); URL.revokeObjectURL(url);
+        });
+      }
+    });
+  </script>
+</body>
+</html>
